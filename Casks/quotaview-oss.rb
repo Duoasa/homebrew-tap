@@ -1,15 +1,14 @@
 cask "quotaview-oss" do
-  version "0.9.9,6"
-  sha256 "69bc1373b6133185366c50d4efd5f9df3331316eb72445fb9d92a87e2125babc"
+  version "0.9.9,7"
+  sha256 "37b47e38278ac5884d5e5b4c96389c27b5fe3ff7a7d903b75f6c8ea16d18623b"
 
-  url "https://github.com/Duoasa/QuotaView/releases/download/v#{version.csv.first}-build.#{version.csv.second}/QuotaView-v#{version.csv.first}-build.#{version.csv.second}.zip",
-      verified: "github.com/Duoasa/QuotaView/"
+  url "https://github.com/Duoasa/QuotaView/releases/download/v#{version.csv.first}-build.#{version.csv.second}/QuotaView-v#{version.csv.first}-build.#{version.csv.second}.zip"
   name "QuotaView Open Source"
-  desc "Open-source edition (0.9.9) of QuotaView macOS Dynamic Island for AI coding agents"
+  desc "Open-source Dynamic Island and quota monitor for AI coding agents"
   homepage "https://quotaview.app/compare/"
 
   auto_updates true
-  depends_on macos: ">= :sonoma"
+  depends_on macos: :sonoma
 
   app "QuotaView.app"
 end

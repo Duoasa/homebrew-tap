@@ -1,6 +1,6 @@
 cask "quotaview" do
-  version "1.0.2,38"
-  sha256 "c4f48b7cc98d01d5e026e67be54d4b3504e5a004956f228ea748d547e6cfb226"
+  version "1.0.3,4"
+  sha256 "2ab746095788b6b565c5800c287f7c61fca5ff30c7a5a74c052e5da7537b65b9"
 
   url "https://github.com/Duoasa/QuotaView/releases/download/macos-official-v#{version.csv.first}-build.#{version.csv.second}/QuotaView-macos-official-v#{version.csv.first}-build.#{version.csv.second}.zip"
   name "QuotaView"

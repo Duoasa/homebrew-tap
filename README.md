@@ -8,7 +8,7 @@ Official Homebrew Cask tap for **[QuotaView](https://quotaview.app/)** — a nat
 brew install --cask duoasa/tap/quotaview
 ```
 
-## Install Open-Source Edition (0.9.9 Build 6)
+## Install Open-Source Edition (0.9.9 Build 7)
 
 ```bash
 brew install --cask duoasa/tap/quotaview-oss
